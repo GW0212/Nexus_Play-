@@ -1,4 +1,23 @@
 {
+  "2990": {
+    "appid": 2990,
+    "name": "FlatOut 2",
+    "developer": "Bugbear Entertainment, ZOOM Platform Media, Jordan Freeman Group",
+    "publisher": "Strategy First",
+    "score_rank": 95,
+    "positive": 19159,
+    "negative": 813,
+    "userscore": 95,
+    "owners": "1,000,000 .. 2,000,000",
+    "average_forever": 320,
+    "average_2weeks": 0,
+    "median_forever": 120,
+    "median_2weeks": 0,
+    "price": "199",
+    "initialprice": "999",
+    "discount": "80",
+    "ccu": 294
+  },
   "12210": {
     "appid": 12210,
     "name": "Grand Theft Auto IV: The Complete Edition",
@@ -9,14 +28,14 @@
     "negative": 31167,
     "userscore": 83,
     "owners": "5,000,000 .. 10,000,000",
-    "average_forever": 1710,
-    "average_2weeks": 334,
-    "median_forever": 751,
-    "median_2weeks": 112,
+    "average_forever": 1667,
+    "average_2weeks": 369,
+    "median_forever": 829,
+    "median_2weeks": 121,
     "price": "599",
     "initialprice": "1999",
     "discount": "70",
-    "ccu": 7291
+    "ccu": 7996
   },
   "5577110": {
     "appid": 5577110,
@@ -35,6 +54,6 @@
     "price": "0",
     "initialprice": "0",
     "discount": "0",
-    "ccu": 2
+    "ccu": 1
   }
 }
